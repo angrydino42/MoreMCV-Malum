@@ -1,0 +1,12 @@
+{
+  "block.moremcv_m.runewood_chest": "Runewood Chest",
+  "block.moremcv_m.runewood_trapped_chest": "Runewood Trapped Chest",
+  "block.moremcv_m.soulwood_chest": "Soulwood Chest",
+  "block.moremcv_m.soulwood_trapped_chest": "Soulwood Trapped Chest",
+  
+  "container.moremcv_m.runewood_chest": "Runewood Chest",
+  "container.lolmcv.runewood_chestDouble": "Large Runewood Chest",
+  "container.moremcv_m.soulwood_chest": "Soulwood Chest",
+  "container.lolmcv.soulwood_chestDouble": "Large Soulwood Chest"
+}
+

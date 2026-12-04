@@ -1,0 +1,7 @@
+{
+    "parent": "moremcv_m:block/chests/chest_base",
+    "textures": {
+        "wood_type": "moremcv_m:entity/chest/trapped/runewood",
+        "particle": "malum:block/runewood/runewood_planks"
+    }
+}

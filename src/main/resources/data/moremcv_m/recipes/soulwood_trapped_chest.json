@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "trapped_chest",
+  "ingredients": [
+    {
+      "item": "moremcv_m:soulwood_chest"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    }
+  ],
+  "result": {
+    "item": "moremcv_m:soulwood_trapped_chest"
+  }
+}

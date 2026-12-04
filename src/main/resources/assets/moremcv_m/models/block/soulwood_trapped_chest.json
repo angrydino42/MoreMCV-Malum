@@ -1,0 +1,7 @@
+{
+    "parent": "moremcv_m:block/chests/chest_base",
+    "textures": {
+        "wood_type": "moremcv_m:entity/chest/trapped/soulwood",
+        "particle": "malum:block/soulwood/soulwood_planks"
+    }
+}
